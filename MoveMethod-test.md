@@ -1,4 +1,4 @@
-Simple test, where static method from one class call methods from another class.
+Simple test, where static method from one class use members from another class.
 
 <table border=0 cellspacing=0 cellpadding=0>
 <caption><strong>Expected refactorings</caption>
