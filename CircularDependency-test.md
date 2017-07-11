@@ -1,0 +1,74 @@
+Check that the algorithms correctly process circular dependencies: fooA calls fooB, fooB calls fooC, fooC cals fooA.
+
+<table border=0 cellspacing=0 cellpadding=0>
+<caption><strong>Expected refactorings</caption>
+<tr><th>Member</th><th>Move to</th></tr>
+<tr><td>ClassB.fooB() </td><td align=right> ClassA</td></tr>
+<tr><td>ClassC.fooC() </td><td align=right> ClassA</td></tr>
+</table>
+
+<table border=0 cellspacing=0 cellpadding=0>
+<caption><strong>or</caption>
+<tr><th>Member</th><th>Move to</th></tr>
+<tr><td>ClassA.fooA() </td><td align=right> ClassB</td></tr>
+<tr><td>ClassC.fooC() </td><td align=right> ClassB</td></tr>
+</table>
+
+<table border=0 cellspacing=0 cellpadding=0>
+<caption><strong>or</caption>
+<tr><th>Member</th><th>Move to</th></tr>
+<tr><td>ClassA.fooA() </td><td align=right> ClassC</td></tr>
+<tr><td>ClassB.fooB() </td><td align=right> ClassC</td></tr>
+</table>
+
+
+```java
+package circularDependency;
+
+public class ClassA {
+
+    static void fooA() {
+        ClassB.fooB();
+        ClassB.fooB();
+        ClassB.fooB();
+        ClassB.fooB();
+        ClassB.fooB();
+        ClassB.fooB();
+        ClassB.fooB();
+    }
+}
+
+```
+
+```java
+package circularDependency;
+
+public class ClassB {
+
+    static void fooB() {
+        ClassC.fooC();
+        ClassC.fooC();
+        ClassC.fooC();
+        ClassC.fooC();
+        ClassC.fooC();
+        ClassC.fooC();
+    }
+}
+```
+
+```java
+package circularDependency;
+
+public class ClassC {
+
+    static void fooC() {
+        ClassA.fooA();
+        ClassA.fooA();
+        ClassA.fooA();
+        ClassA.fooA();
+        ClassA.fooA();
+        ClassA.fooA();
+    }
+}
+
+```
