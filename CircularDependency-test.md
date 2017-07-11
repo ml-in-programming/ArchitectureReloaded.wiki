@@ -1,4 +1,4 @@
-Check that the algorithms correctly process circular dependencies: fooA calls fooB, fooB calls fooC, fooC cals fooA.
+Check that the algorithms correctly process circular dependencies: fooA calls fooB, fooB calls fooC, fooC calls fooA.
 
 <table border=0 cellspacing=0 cellpadding=0>
 <caption><strong>Expected refactorings</caption>
