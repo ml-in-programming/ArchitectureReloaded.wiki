@@ -6,7 +6,11 @@
 `AnalysisScope` (i.e. set of files).
 
 <p align="center">
-  <img src="https://github.com/ml-in-programming/ArchitectureReloaded/wiki/structure-diagram.png">
+  <img src="https://github.com/ml-in-programming/ArchitectureReloaded/wiki/images/platform-interaction-diagram.png">
+</p>
+
+<p align="center">
+  <img src="https://github.com/ml-in-programming/ArchitectureReloaded/wiki/images/inner-structure-diagram.png">
 </p>
 
 `RefactoringExecutionContext` — an utility that runs metrics and algorithms calculation. Results of metrics calculation are stored inside `MetricsRun`.
