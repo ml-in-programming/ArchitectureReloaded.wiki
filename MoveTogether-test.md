@@ -7,7 +7,7 @@ So it's good idea to move them together.
 <caption><strong>Expected refactorings</caption>
 <tr><th>Member</th><th>Move to</th></tr>
 <tr><td align=center>ClassB.methodB1()</td><td align=center>ClassA</td></tr>
-<tr><td align=center>ClassB.methodB1()</td><td align=center>ClassA</td></tr>
+<tr><td align=center>ClassB.methodB2()</td><td align=center>ClassA</td></tr>
 </table>
 
 
