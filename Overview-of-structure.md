@@ -3,11 +3,13 @@
 `MetricsProfile` — a set of `MetricInstance`s.
 
 `MetricsExecutionContext` — data that might be useful to calculate some metric. Stores references to `Project` and
-`AnalysisScope` (i.e. set of files).
+`AnalysisScope`.
 
 <p align="center">
   <img src="https://github.com/ml-in-programming/ArchitectureReloaded/wiki/images/platform-interaction-diagram.png">
 </p>
+
+After clicking at _Search for refactorings..._ button `AutomaticRefactoringAction` is run by IDEA internal mechanisms. It receives current `Project` and `AnalysisScope` as it's parameters. `Project` is just a current project and `AnalysisScope` stores all the data (set of files) that should be processed. Both these objects are passed to a `RefactoringExecutionContext` which executes various algorithms and shows the results to user.
 
 <p align="center">
   <img src="https://github.com/ml-in-programming/ArchitectureReloaded/wiki/images/inner-structure-diagram.png">
