@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/ml-in-programming/ArchitectureReloaded/wiki/structure-diagram.png">
+</p>
+
 `MetricInstance` — some metric with upper and lower thresholds and enable flag.
 
 `MetricsProfile` — a set of `MetricInstance`s.
